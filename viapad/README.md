@@ -25,7 +25,7 @@ python tools/build_addon.py --android-jar "<android.jar 路径>" --d8 "<d8 路�
 
 产物：`build/addon/classes.dex`。本次参考 SHA-256：`10975eda0849b74b7d48c3d03858c75e6c129ac0408f4e08133f5bcc3b9bb829`（仅用于本次产物核对，跨环境数值可不同）。本包只含增强层源码与文档，不含 Via 原包和签名；单独 dex 不是可直接安装的 APK。
 
-离线烟测：`qa/host_smoke.py` 150 项、`qa/nav_smoke.py` 188 项通过。会话重启后的侧栏状态恢复未定义。
+离线烟测：`qa/host_smoke.py` 150 项、`qa/nav_smoke.py` 188 项通过。
 
 ## English
 
