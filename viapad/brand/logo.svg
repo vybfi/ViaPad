@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="vp-logo-title vp-logo-desc">
+  <title id="vp-logo-title">ViaPad</title>
+  <desc id="vp-logo-desc">Original mark: a bright origami V folded from paper-white and sky-blue facets, set on a deep sea-indigo tablet with a quiet vertical tab on the left.</desc>
+
+  <!-- 1. Tablet base: deep sea indigo, flat fill, generous corner radius. -->
+  <g id="base">
+    <rect x="0" y="0" width="1024" height="1024" rx="236" ry="236" fill="#132B5E"/>
+  </g>
+
+  <!-- 2. Vertical tab strip at the left: a single quiet blue capsule with one sky pinhole. -->
+  <g id="tab">
+    <rect x="164" y="292" width="118" height="444" rx="59" ry="59" fill="#2B57A3"/>
+    <circle cx="223" cy="384" r="15" fill="#84DBFF"/>
+  </g>
+
+  <!-- 3. Origami V: four folds sharing one apex; every facet is a flat editable polygon. -->
+  <g id="origami-v">
+    <!-- left arm, outer face catching the light -->
+    <polygon id="fold-left-outer" points="306,280 392,280 544,818" fill="#F5FAFF"/>
+    <!-- left arm, inner turn of the paper -->
+    <polygon id="fold-left-inner" points="392,280 482,280 544,618 544,818" fill="#84DBFF"/>
+    <!-- right arm, lit inner face -->
+    <polygon id="fold-right-inner" points="668,280 606,280 544,618 544,818" fill="#F5FAFF"/>
+    <!-- right arm, cool outer face -->
+    <polygon id="fold-right-outer" points="754,280 668,280 544,818" fill="#5DB7F7"/>
+  </g>
+</svg>
